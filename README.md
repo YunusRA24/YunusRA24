@@ -14,7 +14,6 @@ I'm passionate about building scalable software solutions that solve real-world 
 
 - **Software Engineering Intern** @ General Dynamics Mission Systems (May 2025 - Aug 2025)
 - **Software Engineering Intern** @ General Dynamics Mission Systems (Jun 2024 - Aug 2025)
-- **Computer Science Student** @ University of Michigan (Graduating May 2027)
 
 ## 🚀 Main Skills
 
