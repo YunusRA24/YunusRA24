@@ -8,7 +8,7 @@
 
 ## 👋 My Mission
 
-I'm passionate about building scalable software solutions that solve real-world problems! As a Computer Science student at the University of Michigan, I love bridging the gap between technical innovation and practical applications. Currently working on modernizing critical defense systems and developing AI-powered applications.
+I'm passionate about building scalable software solutions that solve real-world problems! As a Computer Science student at the University of Michigan, I love bridging the gap between technical innovation and practical applications. Currently working on passion projects and developing AI-powered applications.
 
 ## 💼 Experience
 
